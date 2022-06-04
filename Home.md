@@ -6,6 +6,23 @@ Much of what is true about SPF.js also applies to SpfPhp. [Make sure you underst
 
 That said, SpfPhp tries to be as user-friendly as possible, allowing interaction through simple progressive enhancement of HTML via the addition of attributes.
 
-### [Installation](./installation)
+# Example
 
-### [Usage](./usage)
+```php
+<?php
+SpfPhp::beginCapture();
+
+?>
+<html>
+    <head>
+        <title>Example</title>
+    </head>
+    <body>
+        <div id="content" x-spfphp-capture>Hello world!</div>
+    </body>
+</html>
+<?php
+
+// Then tell SpfPhp we need it
+SpfPhp::autoRender();
+```
