@@ -6,6 +6,6 @@ Much of what is true about SPF.js also applies to SpfPhp. [Make sure you underst
 
 That said, SpfPhp tries to be as user-friendly as possible, allowing interaction through simple progressive enhancement of HTML via the addition of attributes.
 
-# [Installation](/installation)
+### [Installation](./installation)
 
-# [Usage](/usage)
+### [Usage](./usage)
