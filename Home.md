@@ -5,3 +5,7 @@ SpfPhp is a library to easily integrate existing PHP sites or a standard knowled
 Much of what is true about SPF.js also applies to SpfPhp. [Make sure you understand how to work with it before trying this out.](https://youtube.github.io/spfjs/documentation/)
 
 That said, SpfPhp tries to be as user-friendly as possible, allowing interaction through simple progressive enhancement of HTML via the addition of attributes.
+
+# [Installation](/installation)
+
+# [Usage](/usage)
